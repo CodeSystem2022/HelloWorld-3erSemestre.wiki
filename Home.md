@@ -4,6 +4,7 @@ consiste en la selección de un destino turístico, con la opción de agregar un
 
 
 ## | INTEGRANTES | 
+--|
  Corvalán Emir| 
 Gómez Marcos| 
 Morales Macarena| 
