@@ -1,19 +1,15 @@
-### Proyecto HelloWorld TOURS
-HelloWorld Tours es un programa pensado en para la venta de viajes turísticos, receptando en una base de datos los usuarios que hayan adquirido pasajes;
-consiste en la selección de un destino turístico, con la opción de agregar un servicio adicional; y seleccionar el método de pago que se desee. Además, se selecciona mediante una matriz el asiento en que se va a trasladar hasta el lugar de destino, y se deben ingresar los datos personales.-  
+### HelloWorld Asistencia
 
+Experiencia de aprendizaje de clases de programación y laboratorio, cada unos de los integrantes simula ser un Scrum Master, rotativo de manera semanal, el cual crea un board, asigna tareas mediante issues, las que tienen que ser subidas por la persona asignada, trabajando en simultaneo con git bash. Practicando de esta manera tanto el rol de Scrum como el trabajo en equipo, empleado ramas, efectuando modificaciones y fusionando los cambios mediante merge para incorporarlos a la rama principal.  # ¡Incorpora las mejores prácticas del trabajo en equipo mientras fortaleces tus habilidades en Scrum!!
 
-## | INTEGRANTES | 
---|
- Corvalán Emir| 
-Gómez Marcos| 
-Morales Macarena| 
-Reche F. Valentina| 
-Shapasnikoff Florencia| 
-Tejada Francisco|
+Se crea un proyecto semanal, incorporando lo trabajado en lenguaje Phyton, Java y JavaScript. 
 
-* Lenguaje de Programación utilizado --> Phyton
-* Conocimientos Aplicados:
-  - Creación de Matrices
-  - Creación de Clases
-  - Creación de base de datos, con conexión a Postgres
+## | COLABORADORES | 
+
+* Corvalán Emir| 
+* Gómez Marcos| 
+* Morales Macarena| 
+* Reche F. Valentina| 
+* Shapasnikoff Florencia| 
+* Tejada Francisco|
+
